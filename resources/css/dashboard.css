@@ -1,0 +1,40 @@
+/* Dashboard statistics cards */
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.stat-card h3 {
+    font-size: 18px;
+    color: #555;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Dashboard navigation */
+
+.navigation-section {
+    margin-top: 15px;
+}
+
+.navigation-section {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* Statistics grid */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
